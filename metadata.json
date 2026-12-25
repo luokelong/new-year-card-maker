@@ -1,0 +1,8 @@
+{
+  "name": "New Year Card Maker",
+  "description": "Customize card designs, layouts, greetings, year & print themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
